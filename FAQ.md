@@ -1,1 +1,4 @@
-I will add content here!
+**Q1)** What data types supported by RTCGAToolbox?<br/>
+**A1)** Currently RTCGAToolbox supports 13 different data types as a client. Users can access all list from ["Supported Data Types"](https://github.com/mksamur/RTCGAToolbox/wiki/Supported-Data-Types) section. There are several other data currently are not supported by the tool due to huge data amount. We are working on these data types to integrate with the RTCGAToolbox.<br/><br/>
+**Q2)** Can I use RTCGAToolbox with Windows environment?<br/>
+**A2)** Unfortunately RTCGAToolbox can only works with Linux and Mac Os operating systems. Files that are produced by Firehose pipelines currently too longer and Windows environments does not support such longer paths! As a user you can install RTCGAToolbox into you Windows operating system but when you call the client function you will get an error message: _"Error in untar2(tarfile, files, list, exdir) : incomplete block on file"_ <br/><br/>
