@@ -1,3 +1,6 @@
+### Release 1.2.1 (2015-03-30)
+* "show" function has been added for FirehoseData object.
+
 ### Release 1.2.0 (2015-03-13)
 * Client functions has been updated
 * All objects are compatible with previous version
