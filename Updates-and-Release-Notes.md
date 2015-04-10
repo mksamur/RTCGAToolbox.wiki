@@ -1,3 +1,6 @@
+### Release 1.2.4 (2015-04-10)
+* Barcode - UUIDs converter has been implemented. If you set "getUUIDs" parameter as TRUE (default FALSE) on "getFirehoseData" function, RTCGAToolbox gets UUIDs for each barcode that are stored in the return object. 
+
 ### Release 1.2.3 (2015-04-10)
 * getFirehoseData function has been updated due to updated connections
 
