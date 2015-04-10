@@ -1,3 +1,6 @@
+### Release 1.2.3 (2015-04-10)
+* getFirehoseData function has been updated due to updated connections
+
 ### Release 1.2.2 (2015-04-04)
 * File size limit: Users can set max file size for download. getFirehoseData(fileSizeLimit=500,...
 
