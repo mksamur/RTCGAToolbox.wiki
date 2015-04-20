@@ -1,3 +1,9 @@
+### Release 1.3.0 (2015-04-19)
+* Two new methods have been added: "getData(FirehoseDataObject,data_type)" will help users to export data from data object. Eg: brcaClinical = getData(brcaObject,"Clinical")
+* showResults() function will help users to export toptable or correlation results
+* Vignette has been updated
+* Some code and internal function updates have been done
+* Data objects have been updated. Genes coordinate data has been removed. Now users can use "Homo.sapiens" packet from Bioconductor project for same purpose. Sample code has been provided. Please see vignette or function help ?getReport
 ### Release 1.2.4 (2015-04-10)
 * Barcode - UUIDs converter has been implemented. If you set "getUUIDs" parameter as TRUE (default FALSE) on "getFirehoseData" function, RTCGAToolbox gets UUIDs for each barcode that are stored in the return object. 
 
