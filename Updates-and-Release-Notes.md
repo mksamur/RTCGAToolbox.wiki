@@ -1,3 +1,7 @@
+### Release 1.9.4 (2015-05-28)
+* RTCGAToolbox has been available on Biocondoctor since 1.9.2
+* aaronwolen has implemented the destdir parameter. Users can specify destination directory for permanent data files.
+
 ### Release 1.3.0 (2015-04-19)
 * Two new methods have been added: "getData(FirehoseDataObject,data_type)" will help users to export data from data object. Eg: brcaClinical = getData(brcaObject,"Clinical")
 * showResults() function will help users to export toptable or correlation results
